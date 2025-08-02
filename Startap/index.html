@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мухаммад — Веб-разработчик</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0e0e0e;
+      color: #f4f4f4;
+      line-height: 1.6;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: #00ffd5;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+    section {
+      margin-bottom: 40px;
+      max-width: 600px;
+      text-align: center;
+    }
+    .skills span {
+      display: inline-block;
+      background: #222;
+      padding: 8px 12px;
+      margin: 5px;
+      border-radius: 8px;
+      border: 1px solid #333;
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #00ffd5;
+      color: #000;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 40px;
+    }
+    .portfolio-button {
+  margin-bottom: 30px; /* Отступ снизу */
+}
+    img.qr {
+      max-width: 200px;
+      border-radius: 12px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="typed-name">Мухаммад</h1>
+    <p>Веб-разработчик / 13 лет </p>
+  </header>
+
+  <section>
+    <h2>Обо мне</h2>
+    <p>Привет! Я Мухаммад — веб-разработчик из Кзахстана, который создает современные сайты. Работаю с HTML, CSS, JavaScript и чучуть Figma. Люблю чистый код и стильный дизайн.</p>
+  </section>
+
+  <section>
+    <h2>Навыки</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Figma</span>
+    </div>
+  </section>
+
+    <h2>Портфолио</h2>
+    <p>Посмотрите мои проекты на Canva:</p>
+<a href="https://www.canva.com/design/DAGqzn7uA4w/NsHMI8uHOIrnKpY7gHimeA/edit" class="button portfolio-button" target="_blank">Открыть портфолио</a>
+  </section>
+
+  <section>
+    <h2>Связаться</h2>
+    <p>Мои соцсети с низу :)</p>
+    <a href="./bb.html" class="button">Написать</a>
+  </section>
+
+  <br>
+  <section>
+    <h2>Поддержать меня</h2>
+    <p>Если мой труд был полезен — вы можете отправить донат 🙏</p>
+    <p>Kaspi gold ниже :</p>
+    <span>+7(702)0742582 Myhammad A.</span>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Мухаммад. Все права защищены.</p>
+  </footer>
+
+  <script>
+    // Анимация набора имени в заголовке
+    const text = "Мухаммад";
+    const element = document.getElementById("typed-name");
+    element.textContent = "";
+    let index = 0;
+
+    function typeText() {
+      if (index < text.length) {
+        element.textContent += text.charAt(index);
+        index++;
+        setTimeout(typeText, 150);
+      }
+    }
+
+    window.addEventListener("load", typeText);
+  </script>
+</body>
+</html>
